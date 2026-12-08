@@ -4,4 +4,5 @@ public class Employee {
     private String ename;
     private double sal;
 
+    //constructor here;
 }
